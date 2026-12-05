@@ -1,0 +1,5 @@
+build/
+install/
+log/
+*.ikcache
+demo_launch_log*.txt
